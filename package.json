@@ -5,7 +5,7 @@
   "main": "index.js",
   "dependencies": {},
   "devDependencies": {
-    "pre-commit": "^1.2.2"
+    "pre-commit": "^2.0.0"
   },
   "scripts": {
     "create-md": "node index.js",
